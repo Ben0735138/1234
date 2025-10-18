@@ -1,0 +1,10 @@
+{
+    "end + page down": {
+        "type": "message",
+        "param": "Wykryto skrót End + PgDown"
+    },
+    "ctrl + shift + caps lock + tab + f12": {
+        "type": "command",
+        "param": "start"
+    }
+}
